@@ -526,14 +526,14 @@ HIGHLIGHTS
   margin-bottom: 24px;
 }
 
-.highlight__subtitle {
+.highlight__subtitle { 
   font-size: 20px;
   margin-bottom: 16px;
   text-align: center;
 }
 
 /* 
-
+ 
 FEATURES 
 
 */
@@ -605,11 +605,69 @@ footer {
   padding: 0 8px;
 }
 
+
+.pricing__img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+}
+
+#values .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.values__text {
+    width: 50%;
+}
+
+.pricing__img {
+    width: 50%;
+    max-width: 500px;
+    height: auto;
+}
+
+#values .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.values__text {
+    width: 50%;
+}
+
+.pricing__img {
+    width: 50%;
+    max-width: 500px;
+    height: auto;
+
+
+#values .container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.values__text {
+    width: 50%;
+}
+
+.pricing__img {
+    width: 50%;
+    max-width: 500px;
+    height: auto;
+}
+
+
+
+
 /* SMALL PHONES, TABLETS, LARGE SMARTPHONES */
 @media (max-width: 768px) {
   .header__description {
     padding: 0 24px;
-  }
+  }   
 
   h1 {
     font-size: 40px;
@@ -866,7 +924,7 @@ footer {
     }
     #pricing .row {
         margin-top: 40px;
-    }
+       }
 }
 
 @media(max-width: 640px) {
